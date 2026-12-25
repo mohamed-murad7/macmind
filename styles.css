@@ -254,6 +254,7 @@ footer p { margin-top: 22px; padding: 0 16px; font-size: 12px; color: var(--soft
 .doc { padding: 12vh max(7vw, (100% - 680px) / 2) 14vh; }
 .doc h2 { margin: 6vh 0 10px; font-size: 24px; letter-spacing: -.025em; line-height: 1.2; color: var(--ink); }
 .doc p { font-size: 17px; line-height: 1.6; text-wrap: pretty; }
+.doc p + p { margin-top: 12px; }
 .doc h1 + p { margin-top: 28px; font-size: 20px; line-height: 1.5; }
 .doc a { color: var(--blue); }
 
