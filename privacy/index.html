@@ -13,7 +13,7 @@
 </head>
 <body>
 <header class="topbar">
-  <div class="brandbar"><a href="../index.html"><img src="../assets/icon.png" width="40" height="40" alt=""><span>MacMind</span></a><span class="ver">v1.2.1</span></div>
+  <div class="brandbar"><a href="../index.html"><img src="../assets/icon.png" width="40" height="40" alt=""><span>MacMind</span></a><span class="ver">v1.2.2</span></div>
   <a class="back" href="../index.html">Back to home</a>
 </header>
 <main class="doc">
@@ -33,20 +33,23 @@
 <p>“Paste at once” is a second switch, off too. It needs macOS’s Accessibility permission, and uses it only to press Command-V for you.</p>
 
 <h2>Music in browsers</h2>
-<p>Off until you turn it on. Then, once macOS has your OK for each browser, MacMind looks at Chrome’s or Safari’s tabs while the browser plays sound, and shows the page’s title if it is one of about twenty-five well-known music and video sites, such as YouTube.</p>
-<p>The titles are never saved and never sent anywhere, not even to look for lyrics. Chrome’s Incognito windows are left out. Safari doesn’t say which windows are private, so a title from one of them could appear.</p>
+  <p>On in a new copy of MacMind, and yours to turn off in Settings, Notch. An update doesn’t turn it on for you. macOS asks for your OK for each browser first.</p>
+  <p>MacMind then looks at Chrome’s or Safari’s tabs while the browser plays sound, and shows the page’s title if it is one of about twenty-five well-known music and video sites, such as YouTube. Chrome’s Incognito windows are left out. Safari doesn’t say which windows are private, so a title from one of them could appear.</p>
+  <p>The buttons need a switch in the browser itself, “Allow JavaScript from Apple Events”. It is off until you turn it on. With it, MacMind runs a small script in the page that is playing. The script reads the song’s name, artist and time and presses the page’s own buttons, and reads nothing else. While that switch is on, other apps you allow to control the browser can run scripts in its pages too.</p>
+  <p>What you play is never saved. Titles of videos are never sent anywhere. Songs on music sites, such as YouTube Music and Spotify, are looked up for their lyrics as described below.</p>
 
   <h2>When it goes online</h2>
   <p>Checking for app updates sends the identifiers of your apps to Apple and to each app’s own update server.</p>
   <p>MacMind looks for its own updates when you ask, or once a day if you turn that on. It asks GitHub for the newest version’s number and sends nothing about your Mac. GitHub sees your IP address, as any website does. An update installs only when you say so, and only if it carries MacMind’s own signature.</p>
-  <p>Lyrics, if you turn them on, send the song’s title and artist to lrclib.net. Weather, if you turn it on, asks Open-Meteo.com about the city you typed. MacMind never reads your location.</p>
-  <p>The wallpapers come with the app. Nothing is fetched to show them.</p>
+  <p>Lyrics and weather are on in a new copy of MacMind, and yours to turn off in Settings, Notch. An update doesn’t turn them on for you.</p>
+  <p>Lyrics send the song’s title and artist to lrclib.net. Weather asks Open-Meteo.com about a city: the one your time zone is named after, until you choose another. MacMind never reads your location. Both services see your IP address, as any website does.</p>
+  <p>The wallpapers, coming soon, will be part of the app. Nothing will be fetched to show them.</p>
 
   <h2>Sound</h2>
   <p>The equalizer shapes an app’s sound as it plays. Nothing is recorded or kept.</p>
 
   <h2>Lock screen</h2>
-  <p>It starts off. Once you turn it on, anyone near your locked Mac can see the song, the weather and the battery, and use the song’s buttons.</p>
+  <p>It starts off. Once you turn it on, anyone near your locked Mac can see the song, its words, the weather and the battery, and use the song’s buttons.</p>
 
   <h2>This website</h2>
   <p>No cookies and no trackers.</p>
