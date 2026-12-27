@@ -13,7 +13,7 @@
 </head>
 <body>
 <header class="topbar">
-  <div class="brandbar"><a href="../index.html"><img src="../assets/icon.png" width="40" height="40" alt=""><span>MacMind</span></a><span class="ver">v1.2.2</span></div>
+  <div class="brandbar"><a href="../index.html"><img src="../assets/icon.png" width="40" height="40" alt=""><span>MacMind</span></a><span class="ver">v1.2.3</span></div>
   <a class="back" href="../index.html">Back to home</a>
 </header>
 <main class="doc">
@@ -30,12 +30,14 @@
   <h2>Clipboard menu</h2>
   <p>Off until you turn it on. Then MacMind remembers the last thirty things you copied. They are kept in memory, never written to the disk, and gone when MacMind quits.</p>
   <p>What password apps copy is left out. A password copied anywhere else, such as a web page or a note, looks like any other text and will be in the list.</p>
-<p>“Paste at once” is a second switch, off too. It needs macOS’s Accessibility permission, and uses it only to press Command-V for you.</p>
+<p>“Paste at once” is a second switch, off too. It needs macOS’s Accessibility permission. MacMind uses that only to press Command-V for you and, for music in Firefox, the keyboard’s music keys.</p>
 
 <h2>Music in browsers</h2>
   <p>On in a new copy of MacMind, and yours to turn off in Settings, Notch. An update doesn’t turn it on for you. macOS asks for your OK for each browser first.</p>
-  <p>MacMind then looks at Chrome’s or Safari’s tabs while the browser plays sound, and shows the page’s title if it is one of about twenty-five well-known music and video sites, such as YouTube. Chrome’s Incognito windows are left out. Safari doesn’t say which windows are private, so a title from one of them could appear.</p>
-  <p>The buttons need a switch in the browser itself, “Allow JavaScript from Apple Events”. It is off until you turn it on. With it, MacMind runs a small script in the page that is playing. The script reads the song’s name, artist and time and presses the page’s own buttons, and reads nothing else. While that switch is on, other apps you allow to control the browser can run scripts in its pages too.</p>
+  <p>MacMind then looks at the tabs of Chrome, Safari, Edge or Brave while that browser plays sound, and shows the page’s title if it is one of about twenty-five well-known music and video sites, such as YouTube. Firefox tells it only the names of its windows.</p>
+  <p>Chrome’s Incognito windows are left out. So are Firefox’s private windows, except for a song on Spotify. Safari doesn’t say which windows are private, and we haven’t confirmed it for Edge and Brave, so a title from a private window there could appear.</p>
+  <p>Except in Firefox, the buttons need a switch in the browser itself, “Allow JavaScript from Apple Events”. It is off until you turn it on. With it, MacMind runs a small script in the page that is playing. The script reads the song’s name, artist and time, the address of its cover and whether it is playing. It presses the page’s own buttons, and reads nothing else. While that switch is on, other apps you allow to control the browser can run scripts in its pages too.</p>
+  <p>Firefox has no such switch. Its buttons are the keyboard’s music keys, which MacMind presses once you allow it under Accessibility in System Settings.</p>
   <p>What you play is never saved. Titles of videos are never sent anywhere. Songs on music sites, such as YouTube Music and Spotify, are looked up for their lyrics as described below.</p>
 
   <h2>When it goes online</h2>
@@ -43,6 +45,7 @@
   <p>MacMind looks for its own updates when you ask, or once a day if you turn that on. It asks GitHub for the newest version’s number and sends nothing about your Mac. GitHub sees your IP address, as any website does. An update installs only when you say so, and only if it carries MacMind’s own signature.</p>
   <p>Lyrics and weather are on in a new copy of MacMind, and yours to turn off in Settings, Notch. An update doesn’t turn them on for you.</p>
   <p>Lyrics send the song’s title and artist to lrclib.net. Weather asks Open-Meteo.com about a city: the one your time zone is named after, until you choose another. MacMind never reads your location. Both services see your IP address, as any website does.</p>
+  <p>Covers for Spotify and for music and videos on websites are pictures on the internet. MacMind gets each one from the address Spotify or the site gives for it, and sends no cookies and nothing about you. The cover isn’t saved to the disk. The server it comes from sees your IP address, as any website does.</p>
   <p>The wallpapers, coming soon, will be part of the app. Nothing will be fetched to show them.</p>
 
   <h2>Sound</h2>
