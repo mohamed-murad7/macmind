@@ -8,6 +8,16 @@ const seen = new IntersectionObserver(entries => {
 }, { rootMargin: '0px 0px -12% 0px' });
 $$('[data-reveal]').forEach(el => seen.observe(el));
 
+// A film runs only while it can be seen.
+function whileSeen(film, shown = () => true) {
+  let near = false;
+  const roll = () => near && !calm && !document.hidden && shown() ? film.play().catch(() => {}) : film.pause();
+  new IntersectionObserver(([e]) => { near = e.isIntersecting; roll(); }, { threshold: .2 }).observe(film);
+  document.addEventListener('visibilitychange', roll);
+  return roll;
+}
+$$('.next video').forEach(film => whileSeen(film));
+
 // Hero: Notch / Smart Care
 const seg = $('.seg');
 if (seg) {
@@ -27,12 +37,8 @@ if (seg) {
   }));
   new ResizeObserver(place).observe(seg);
 
-  // The film runs only while it can be seen.
   const film = $('.hero video');
-  let near = false;
-  const roll = () => near && !calm && !document.hidden && film.closest('.look').classList.contains('on') ? film.play().catch(() => {}) : film.pause();
-  new IntersectionObserver(([e]) => { near = e.isIntersecting; roll(); }, { threshold: .2 }).observe(film);
-  document.addEventListener('visibilitychange', roll);
+  const roll = whileSeen(film, () => film.closest('.look').classList.contains('on'));
   buttons.forEach(b => b.addEventListener('click', roll));
 }
 
